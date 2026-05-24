@@ -12,6 +12,7 @@ php -S localhost:8000 -t public public/index.php
 
 ## Routes
 
+```text
 GET /
 GET /health
 GET /supplies
@@ -21,3 +22,4 @@ GET /login
 POST /login
 GET /logout
 GET /go-home
+```
